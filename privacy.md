@@ -37,4 +37,4 @@ You can revoke Camera, Photos, or Notifications access at any time in the iOS Se
 
 ## Contact
 
-For privacy questions, contact Isaac Zhang through the support channel listed on Framer's App Store page.
+For privacy questions, contact Isaac Zhang at isaac.c.zhang@gmail.com or visit the Framer support page.
